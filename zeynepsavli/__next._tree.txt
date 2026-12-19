@@ -7,4 +7,4 @@
 :HL["/zeynepsavli/_next/static/media/b615dfc46d0472ba-s.p.07wt1b-68kohk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"zeynepsavli","h":96,"c":"$Q2"}]]
-0:{"b":"xUkfOtZzuNkH_Mh9JYGr0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1MaG_kCQ39Fma3hsuRygv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
